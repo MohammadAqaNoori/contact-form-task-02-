@@ -1,4 +1,4 @@
-Contact Form Project
+#Contact Form Project
 Description
 
 This project is a fully responsive Contact Form built using HTML, CSS, and JavaScript.
@@ -56,7 +56,7 @@ CSS: Modern styling, hover effects, responsive design
 
 JavaScript: Form validation and redirect logic
 
-Project Structure
+#Project Structure
 contact-form-task/
 │
 ├── index.html          # Main contact form
@@ -70,7 +70,7 @@ Usage Instructions
 
 Clone the repository:
 
-git clone https://github.com/AqaNoori/contact-form-task
+git clone https:[//github.com/AqaNoori/contact-form-task](https://github.com/MohammadAqaNoori/contact-form-task-02-)
 
 
 Open the project:
@@ -87,15 +87,10 @@ Errors will be highlighted if any field is invalid
 
 Success message appears on success.html if all fields are valid
 
-Screenshots
 
-(Add screenshots here showing desktop and mobile view to demonstrate responsiveness)
 
-Live Demo
 
-(If deployed, add a GitHub Pages link here)
-
-Author
+#Author
 
 Mohammad Aqa Noori
 
