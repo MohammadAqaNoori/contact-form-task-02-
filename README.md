@@ -1,5 +1,5 @@
-#Contact Form Project
-Description
+## Contact Form Project
+# Description
 
 This project is a fully responsive Contact Form built using HTML, CSS, and JavaScript.
 It provides a modern, user-friendly interface for collecting user information and messages from visitors. The form works seamlessly on desktop, tablet, and mobile devices.
@@ -20,7 +20,7 @@ Message
 
 Submit Button
 
-Styling & Layout:
+# Styling & Layout:
 
 Clean and professional layout with proper spacing
 
@@ -40,7 +40,7 @@ Displays error messages with red borders if inputs are invalid
 
 Displays success message on a separate page upon submission
 
-User Experience:
+# User Experience:
 
 Smooth form interactions
 
@@ -48,7 +48,7 @@ Clear feedback for errors and successful submission
 
 Mobile-friendly design ensures accessibility
 
-Technologies Used
+# Technologies Used
 
 HTML: Semantic form structure
 
@@ -56,7 +56,7 @@ CSS: Modern styling, hover effects, responsive design
 
 JavaScript: Form validation and redirect logic
 
-#Project Structure
+# Project Structure
 contact-form-task/
 │
 ├── index.html          # Main contact form
@@ -90,17 +90,17 @@ Success message appears on success.html if all fields are valid
 
 
 
-#Author
+# Author
 
 Mohammad Aqa Noori
 
 Email: Aqa.noori112@gmail.com
 
-GitHub: https://github.com/AqaNoori
+GitHub: [https://github.com/AqaNoori](https://github.com/MohammadAqaNoori)
 
 LinkedIn: (Add your LinkedIn profile link if available)
 
-Project Purpose / Notes
+# Project Purpose / Notes
 
 This project demonstrates:
 
